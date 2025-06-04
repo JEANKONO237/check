@@ -1,0 +1,8 @@
+name: ctrl_check
+version: 1.0.0
+
+dependencies:
+  flutter:
+  firebase_auth:
+  cloud_firestore:
+  google_maps_flutter:
